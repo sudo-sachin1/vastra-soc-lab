@@ -5,12 +5,15 @@ A home lab where I deployed Wazuh SIEM, onboarded a Windows 11 endpoint with Sys
 ## Architecture
 
 ```
-Windows 11 laptop (Sysmon + Wazuh agent)
-                  |
-                  |  events
-                  v                                                                                                     Ubuntu Server VM (Wazuh 5.0 SIEM)
-                  |
-                  v                                                                                                  Dashboard (Threat Hunting)                                                                                                 ```
+Windows 1 laptop Sysmon + Wazuh agent)
+                 |
+                 |  events
+                 v
+Ubuntu Server M (Wazuh 5.0 IEM)
+                 |
+                 v
+Dashboard (Threat hunting)
+```
 
 ## Tools
 
