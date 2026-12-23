@@ -4,11 +4,13 @@ A home lab where I deployed Wazuh SIEM, onboarded a Windows 11 endpoint with Sys
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    A["Windows 11 laptop<br/>Sysmon + Wazuh agent"] -->|events| B["Ubuntu Server VM (VMware)<br/>Wazuh 5.0"]
-    B --> C["Dashboard<br/>Threat Hunting"]
 ```
+Windows 11 laptop (Sysmon + Wazuh agent)
+                  |
+                  |  events
+                  v                                                                                                     Ubuntu Server VM (Wazuh 5.0 SIEM)
+                  |
+                  v                                                                                                  Dashboard (Threat Hunting)                                                                                                 ```
 
 ## Tools
 
